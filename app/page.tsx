@@ -7,6 +7,8 @@ import { Journey } from "@/sections/Journey";
 import { Contact } from "@/sections/Contact";
 import { Navbar } from "@/layout/Navbar";
 import { Footer } from "@/layout/Footer";
+import { Blogs } from "@/sections/Blogs";
+
 
 export default function Home() {
   return (
@@ -17,6 +19,7 @@ export default function Home() {
         <About />
         <Projects />
         <Journey />
+        <Blogs />
         <Contact />
       </main>
       <Footer />
